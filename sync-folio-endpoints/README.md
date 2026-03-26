@@ -26,7 +26,7 @@ git clone https://github.com/FAN-TUAN6/skills/blob/main/sync-folio-endpoints.git
 ### 方式 2：一键安装脚本
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/FAN-TUAN6/skills/sync-folio-endpoints/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/FAN-TUAN6/skills/blob/main/sync-folio-endpoints/main/install.sh | bash
 ```
 
 ### 方式 3：手动安装
