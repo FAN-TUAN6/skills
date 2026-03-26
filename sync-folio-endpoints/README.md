@@ -20,13 +20,13 @@
 ```bash
 # 克隆到 skills 目录
 mkdir -p ~/.claude/skills
-git clone https://github.com/yourusername/sync-folio-endpoints.git ~/.claude/skills/sync-folio-endpoints
+git clone https://github.com/FAN-TUAN6/skills/blob/main/sync-folio-endpoints.git ~/.claude/skills/sync-folio-endpoints
 ```
 
 ### 方式 2：一键安装脚本
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/yourusername/sync-folio-endpoints/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/FAN-TUAN6/skills/sync-folio-endpoints/main/install.sh | bash
 ```
 
 ### 方式 3：手动安装
